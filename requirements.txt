@@ -1,0 +1,14 @@
+duckduckgo-search
+faiss-cpu
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+langgraph
+langgraph-checkpoint-sqlite
+pypdf
+python-dotenv
+requests
+sentence-transformers
+streamlit
